@@ -2,6 +2,7 @@
 
 Infrastructure for AI agent cognition. The layer between
 the model and the mission.
+https://psiclawops.com/
 
 ## What We Ship
 
